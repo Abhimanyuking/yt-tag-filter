@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YT Tag Filter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>YT Tag Filter</h1>
+    </div>
+
+    <div class="section">
+      <div class="tag-input-wrap">
+        <input type="text" id="tagInput" placeholder="Type a tag and press Enter" />
+        <button id="addTagBtn">+</button>
+      </div>
+      <div id="tagList" class="tag-list"></div>
+    </div>
+
+    <p class="hint">Your tags will replace YouTube's default chips. Click a tag on YouTube to see those recommendations.</p>
+
+    <div class="status" id="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

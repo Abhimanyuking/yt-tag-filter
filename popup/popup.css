@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 340px;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: #0f0f0f;
+  color: #f1f1f1;
+}
+
+.container {
+  padding: 16px;
+}
+
+.header {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #272727;
+}
+
+.header h1 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ff4444;
+}
+
+.section {
+  margin-bottom: 12px;
+}
+
+/* Tag Input */
+.tag-input-wrap {
+  display: flex;
+  gap: 6px;
+}
+
+.tag-input-wrap input {
+  flex: 1;
+  padding: 10px 14px;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #f1f1f1;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.tag-input-wrap input:focus {
+  border-color: #ff4444;
+}
+
+.tag-input-wrap input::placeholder {
+  color: #555;
+}
+
+#addTagBtn {
+  width: 40px;
+  height: 40px;
+  background: #ff4444;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#addTagBtn:hover {
+  background: #cc3333;
+}
+
+/* Tag List */
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.tag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: #272727;
+  border: 1px solid #3a3a3a;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #f1f1f1;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.tag-chip .tag-name {
+  color: #ff6b6b;
+  font-weight: 500;
+}
+
+.tag-chip .tag-remove {
+  background: none;
+  border: none;
+  color: #666;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+  transition: color 0.2s;
+}
+
+.tag-chip .tag-remove:hover {
+  color: #ff4444;
+}
+
+/* Hint */
+.hint {
+  font-size: 11px;
+  color: #666;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+/* Status */
+.status {
+  text-align: center;
+  font-size: 11px;
+  color: #4caf50;
+  min-height: 16px;
+}
